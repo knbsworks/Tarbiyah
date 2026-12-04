@@ -1,0 +1,32 @@
+TARBIYAH · SETTINGS REBUILD v1.1
+================================
+Scope: Settings only.
+
+Rebuilt from root to core:
+- New semantic Settings DOM with no inline styles or inline event handlers.
+- New isolated responsive stylesheet: public/assets/css/settings.css
+- New Settings runtime with delegated events, focus management, Escape/back handling,
+  body scroll lock, state syncing, responsive detail navigation, and reset confirmation.
+- Desktop/tablet: two-pane Settings workspace with category navigation and detail area.
+- Mobile: single-pane category list with dedicated detail views and Back navigation.
+- Preserved existing prayer, clock, haptic, Hasanāt, night-sky, progress, app,
+  privacy, site-info and about functionality through the original underlying APIs.
+- Added 44px+ touch controls, safe-area support, keyboard focus states,
+  reduced-motion handling, no horizontal-layout dependency, and internal scrolling.
+- Service worker cache updated to include the new Settings stylesheet.
+
+Integration-only edits (no Explore or Atmosphere redesign):
+- navigation-panels-runtime.js: points outside-click logic to the new Settings surface.
+- modal-system.js: recognises the new Settings overlay/surface/close control.
+- sticky-app-runtime.js: recognises the new Settings row/label classes for accessibility.
+
+Validation performed:
+- HTML parsed successfully; no duplicate IDs.
+- Settings subtree: 0 inline style attributes and 0 inline event handlers.
+- Settings subtree: no legacy Settings modal classes reused.
+- 8 Settings categories and 8 corresponding detail views verified.
+- 6 switches and 6 atmosphere range controls verified.
+- settings.css parsed with 0 CSS parser errors and contains 0 !important declarations.
+- All project JavaScript files pass node --check syntax validation.
+
+Standalone Explore and Atmosphere panels were intentionally left untouched for the next stages.

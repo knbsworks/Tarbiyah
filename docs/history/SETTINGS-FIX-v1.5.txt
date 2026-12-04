@@ -1,0 +1,13 @@
+TARBIYAH v1.5 — MAIN SCROLLBAR THEME
+
+Scope: Main website scrollbar only.
+
+Changes:
+- Replaced the old generic global WebKit scrollbar track/thumb rules with a viewport-scoped Tarbiyah scrollbar.
+- Desktop scrollbar uses deep emerald track and gold gradient thumb.
+- Added subtle hover/active states while keeping the visual restrained.
+- Internal panel/modal scrollbars remain governed by their existing local styles.
+- Mobile scrollbar hiding below 769px remains unchanged.
+- Service-worker shell cache bumped from settings-r4 to settings-r5.
+
+No Explore or standalone Atmosphere redesign was performed.

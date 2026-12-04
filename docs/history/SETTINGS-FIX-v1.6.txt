@@ -1,0 +1,13 @@
+Tarbiyah Settings v1.6 — Compact Content Density
+
+Scope: Settings only. Explore and standalone Atmosphere are unchanged.
+
+Changes:
+- Reduced oversized internal Settings typography and spacing.
+- Reduced desktop Settings workspace from 1040×780 max to 980×720 max.
+- Compacted category rows, detail headers, cards, row spacing, action rows, previews and overview cards.
+- Reduced display/body text sizes to sit more naturally beside the main Tarbiyah UI.
+- Preserved Tarbiyah Cormorant/Cinzel/Arabic font system.
+- Preserved 44px minimum interactive height on phones for accessibility/touch reliability.
+- Kept the existing rebuilt toggle geometry and mobile edge gaps.
+- Service-worker cache bumped to settings-r6.

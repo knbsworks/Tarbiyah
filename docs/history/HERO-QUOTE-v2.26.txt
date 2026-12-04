@@ -1,0 +1,8 @@
+Tarbiyah v2.26 — Reveal bar alignment + mobile quote stability
+
+- Reduced the Ṣalāh reveal band to 32px on desktop and mobile.
+- Replaced the device-dependent mosque emoji with a fixed SVG mark for reliable optical alignment.
+- Locked icon, title, divider and “Tap to reveal” to one 13–14px line box.
+- Rebuilt the external daily reflection as a centered two-line layout: Arabic first, English + reference second.
+- Isolated RTL Arabic from surrounding page flow to prevent the mobile edge-splitting seen in v2.25.
+- Bumped reveal quote cache marker to r6.

@@ -1,0 +1,14 @@
+TARBIYAH v2.12 VALIDATION
+
+PASS · all public/assets/js/*.js parse with node --check
+PASS · atmosphere.css, settings.css, explore.css and tarbiyah.css parse with tinycss2 (0 stylesheet errors)
+PASS · 0 duplicate HTML IDs
+PASS · Atmosphere panel has 0 inline onclick/oninput/onchange handlers
+PASS · atmosphere.css contains 0 !important declarations
+PASS · legacy #wxPanel panel DOM removed
+PASS · dedicated atmosphere.css linked and service-worker cached
+PASS · desktop Atmosphere dialog tested at 1365x768 with no page horizontal overflow
+PASS · mobile Atmosphere dialog tested at 390x844 with 8px+ left/right edge clearance and no page horizontal overflow
+PASS · Rain slider and direction controls update through the new runtime binding
+PASS · modal-system surface click protection does not block Atmosphere controls or Close
+PASS · Salah five prayer columns retain identical positions after time-text mutation

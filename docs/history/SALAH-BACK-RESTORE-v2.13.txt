@@ -1,0 +1,6 @@
+TARBIYAH v2.13 · ṢALĀH BACK RESTORE
+
+- Restored the full Today’s Ṣalāh reverse face used before v2.12.
+- Keeps the 3D flip and near-black emerald reverse surface.
+- Restores the full prayer bar, countdowns, live clock and location on the back.
+- Atmosphere v2.12 rebuild is otherwise unchanged.

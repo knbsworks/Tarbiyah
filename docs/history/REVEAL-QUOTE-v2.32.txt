@@ -1,0 +1,6 @@
+Tarbiyah v2.32 — Reveal visual-slot alignment
+
+The reveal front no longer relies on mixed emoji/Cinzel/Cormorant baselines.
+The existing masjid icon is untouched. The icon, title and hint occupy fixed-height visual slots, and each visible glyph is centered from the slot midpoint. The separator is generated inside the text track.
+
+No changes were made to quote cycling, 3D flipping, or the reverse-face Salah progress logic.

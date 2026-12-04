@@ -1,0 +1,6 @@
+Qurʾān v2.44 — Curated Reciter Picker
+- Replaced the generic visible native reciter dropdown with a Tarbiyah Settings-style chooser.
+- Added a selected-reciter summary card, searchable reciter gallery, style/beta labels, strong selected state, keyboard navigation and responsive one/two-column layouts.
+- Kept the hidden native select as a compatibility hook for the existing recitation engine.
+- Corrected stale “3 Reciters” labels to the current 20-recitation catalogue.
+- Persistent bottom Apple-style player markup and sticky-app runtime were not modified.

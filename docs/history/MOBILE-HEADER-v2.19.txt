@@ -1,0 +1,7 @@
+Tarbiyah v2.19 · Mobile Header Utility Alignment
+
+- On phone layouts, Atmosphere now sits immediately to the left of Settings.
+- Atmosphere is rendered as the icon only: no circle, panel background, border, or shadow.
+- Settings keeps its existing launcher treatment.
+- Tablet and desktop header geometry are unchanged.
+- Service-worker cache marker bumped for deployment freshness.

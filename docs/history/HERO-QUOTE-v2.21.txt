@@ -1,0 +1,7 @@
+Tarbiyah v2.21 — Reveal Bar Quote Layout
+
+- Moved the daily English reflection to a dedicated second line on the Ṣalāh Progress front face.
+- Kept the first line focused on the Ṣalāh Progress identity and Tap to reveal action.
+- Centered the quote across the full band on desktop and mobile.
+- Slightly increased the band height to preserve breathing room without making it bulky.
+- Bumped the service-worker reveal quote cache marker to r2.

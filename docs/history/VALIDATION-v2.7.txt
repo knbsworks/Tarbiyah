@@ -1,0 +1,12 @@
+Tarbiyah v2.7 validation
+
+- Explore nested pages: opaque transform-only slide; no opacity blending.
+- Mobile Explore content frame: stable one-cell grid inside explicit flex height.
+- Desktop Settings parent category navigation: no horizontal/enter animation.
+- Nested Settings Privacy Policy / Site Info motion remains enabled.
+- Explore CSS !important rules: 0
+- Settings CSS !important rules: 0
+- Duplicate HTML IDs: 0
+- CSS parser errors: 0
+- JavaScript syntax checks: passed for all public JS assets and service worker.
+- Mobile Explore content viewport tested at 390x844: content height > 600px and destination cards visible.

@@ -1,0 +1,25 @@
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.qurancomplex.gov.sa; img-src 'self' data: blob:; media-src 'self' data: blob: https://download.quranicaudio.com https://quranicaudio.com https://audio.qurancdn.com https://everyayah.com; connect-src 'self' https://api.aladhan.com https://nominatim.openstreetmap.org https://api.quran.com https://api.qurancdn.com https://static.cloudflareinsights.com https://cloudflareinsights.com; frame-src 'none'; worker-src 'self' blob:; manifest-src 'self';
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(self), payment=(), usb=(), serial=(), bluetooth=(), browsing-topics=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+  X-Permitted-Cross-Domain-Policies: none
+
+
+/service-worker.js
+  Cache-Control: no-cache, no-store, must-revalidate
+  Service-Worker-Allowed: /
+
+/manifest.webmanifest
+  Cache-Control: public, max-age=3600
+  Content-Type: application/manifest+json
+
+/icons/*
+  Cache-Control: public, max-age=604800, immutable
+
+/assets/*
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff

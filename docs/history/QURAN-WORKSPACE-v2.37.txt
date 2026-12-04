@@ -1,0 +1,7 @@
+Tarbiyah v2.37 — Qurʾān Workspace
+
+- Reorganised Listen & Reflect around a direct 114-Surah library.
+- Qurʾān is the default listening mode; Duʿāʾ, Reminders and All remain available.
+- Preserved reciter switching, progress/resume, bookmarks, favourites, recent listening, search, range jumps, full player settings, word-by-word/ayah translation, repeat, autoplay, speed, sleep timer, volume and all transport controls.
+- Added compact keyboard-accessible Surah rows and Surah-number search.
+- Sticky bottom Apple-style player intentionally unchanged in markup, controls and behaviour.

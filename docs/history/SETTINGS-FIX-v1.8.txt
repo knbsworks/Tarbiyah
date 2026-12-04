@@ -1,0 +1,7 @@
+Tarbiyah Settings v1.8 — Standard Edges
+
+- Removed the v1.7 curved-display edge treatment completely.
+- Restored the clean, restrained Settings border/radius treatment from v1.6.
+- Preserved all Settings functionality, compact sizing, typography, responsive mobile spacing, toggle fixes, official Tarbiyah cursor, and themed main scrollbar.
+- Explore and standalone Atmosphere remain untouched.
+- Service-worker cache bumped to settings-r8.

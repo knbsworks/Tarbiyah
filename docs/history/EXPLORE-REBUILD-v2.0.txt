@@ -1,0 +1,10 @@
+Tarbiyah v2.0 · Explore responsive rebuild
+
+- Replaced the legacy Explore DOM with isolated trb-explore-* markup.
+- Added dedicated explore.css; legacy Explore CSS is no longer used by the component.
+- Desktop: compact two-pane navigator with category rail and responsive two-column destination cards.
+- Mobile/tablet: edge-safe panel with horizontal category navigator and single-column cards.
+- Removed inline handlers from the Explore panel itself; actions are delegated through explore-runtime.js.
+- Preserved every existing Explore destination and special action.
+- Added focus trap, Escape/backdrop close, focus restoration, scrollbar-stable page locking, touch scroll containment, reduced-motion support and official Tarbiyah cursor integration.
+- Atmosphere implementation itself was not redesigned.

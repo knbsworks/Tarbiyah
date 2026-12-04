@@ -1,0 +1,6 @@
+Tarbiyah v2.15
+
+- Restored the live settings-aware hero clock runtime (analog hands, ticks, digital time/date/Hijri).
+- Today’s Ṣalāh front is now “Ṣalāh Progress” with a visible mobile hint.
+- Reverse face shows the prayed count + five progress dots + a rotating daily reflection.
+- Existing 3D flip and near-black emerald reverse surface are preserved.

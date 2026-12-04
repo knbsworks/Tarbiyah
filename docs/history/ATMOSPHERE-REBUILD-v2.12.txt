@@ -1,0 +1,26 @@
+TARBIYAH v2.12 · ATMOSPHERE REBUILD
+7 September 2026
+
+Scope
+- Fixed Today’s Salah reverse-face geometry while preserving the 3D flip.
+- Rebuilt the standalone Atmosphere panel only. Settings and Explore structures were not redesigned in this pass.
+
+Atmosphere architecture
+- Replaced the legacy wxPanel/wxp-* panel DOM with a new trb-atmos-* responsive workspace.
+- Added dedicated public/assets/css/atmosphere.css.
+- The rendering/audio engine remains the existing WX engine: rain canvas, cloud canvas, lightning canvas, Web Audio rain and thunder.
+- Preserved all four scene presets: Gentle Rain, Tahajjud, Rahmah Storm and Spring Drizzle.
+- Preserved rainfall, elegance, wind/direction, overcast, lightning, master volume, rain ambience and thunder controls.
+- Added a lightweight live panel preview synchronized with the current Atmosphere state.
+- Removed inline Atmosphere panel click/input handlers; interaction is bound from weather-focus-runtime.js.
+- Added proper dialog semantics, focus restoration, backdrop/outside-close integration and mobile safe-area spacing.
+
+Responsive behavior
+- Desktop: centered two-column workspace with scene/preview rail and grouped controls.
+- Mobile/tablet: one continuous, edge-safe scrolling workspace with the same DOM and controls.
+- Wind choices remain fully visible on narrow phones instead of showing a clipped final segment.
+
+Salah stability
+- The reverse face remains a 3D card.
+- The five prayer times now occupy fixed equal columns.
+- Countdown/current-clock/location elements are hidden on the reverse face so live text changes cannot shift the prayer-time positions.

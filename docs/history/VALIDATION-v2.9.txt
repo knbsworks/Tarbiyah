@@ -1,0 +1,11 @@
+Tarbiyah v2.9 validation
+
+- Desktop Settings: all 8 parent categories keep nav pane opacity=1, transform=none, transition=0s.
+- Desktop Contact → Atmosphere separator: 108px (3× previous 36px).
+- Mobile Explore: Install Tarbiyah uses the exact same trb-explore-card component as Settings and peer destinations.
+- Mobile Install and Settings card geometry match (60px height, same padding, radius and background).
+- settings.css: 0 top-level CSS parse errors, 0 !important.
+- explore.css: 0 top-level CSS parse errors, 0 !important.
+- HTML duplicate IDs: 0.
+- All JavaScript files pass node --check.
+- Playwright structural/geometry checks passed at 1365×768 desktop and 390×844 mobile.

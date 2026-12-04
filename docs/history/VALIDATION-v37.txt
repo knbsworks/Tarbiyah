@@ -1,0 +1,71 @@
+Tarbiyah v37 Validation Summary
+
+Static checks
+- JavaScript syntax check: passed for all public/assets/js files and src/index.js.
+- CSS brace/comment balance: passed.
+- HTML duplicate ID check: passed, zero duplicate IDs found.
+- HTML and service-worker local asset references: passed, zero missing references found.
+- Direct native alert()/confirm() runtime calls: removed from app JS files.
+- Old versioned CSS references: removed from HTML/service-worker.
+
+Responsive viewport checks passed
+- 320x568
+- 320x700
+- 360x740
+- 375x667
+- 375x812
+- 390x844
+- 412x915
+- 430x932
+- 480x900
+- 600x960
+- 768x1024
+- 820x1180
+- 1024x768
+- 1180x820
+- 1366x768
+- 1440x900
+- 1920x1080
+- 844x390 landscape
+- 932x430 landscape
+
+Mobile modal close/tap checks passed on 390x844 and 320x568
+- Explore
+- Quick Jump
+- Settings
+- Privacy
+- Terms
+- Disclaimer
+- Install
+- Weather / Atmosphere
+- Prayer Dial
+- What’s New
+- Recitation / Duʿāʾ detail modal
+- Combo Focus
+- Combo Complete
+- Name Edit / Welcome-name modal
+- Generic Scholar modal
+- Mawdudi modal
+- Ishaq modal
+- Sahil modal
+- Nouman modal
+
+Desktop / landscape close/tap spot checks passed
+- Settings
+- Explore
+- Quick Jump
+- Privacy
+- Weather / Atmosphere
+- Prayer Dial
+- What’s New
+- Recitation / Duʿāʾ detail modal
+- Scholar modal
+
+Sub-depth checks passed
+- Settings detail pages: prayer, clock, experience, atmosphere, progress/data, app, privacy, about.
+- Al-Yawm drawers: Tahajjud, Fajr, Morning, Zuhr, Asr, Maghrib, Isha.
+- Main section anchors: home, yawm, listen, dhikr, dua, counter, hasanat, fasting, hijri, learn, scholars, contact.
+- Mobile bottom nav: Today, Qurʾān, Dhikr, Duʿāʾ, Explore.
+
+Known testing limitation
+- These checks were performed in local Chromium with scripted mobile/desktop viewports. They strongly catch layout, overflow, click-through, and syntax errors, but cannot guarantee every physical device/browser condition in the world. The package is ready for official deployment testing on your real Cloudflare URL.

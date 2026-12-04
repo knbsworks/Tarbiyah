@@ -1,0 +1,7 @@
+Tarbiyah v2.0 · Site Info expansion
+
+- Site Info now includes the actual Tarbiyah colour palette and hexadecimal values.
+- Documents Cormorant Garamond, Cinzel, KFGQPC and Amiri roles and weights.
+- Documents surface language, borders, radii, cursor, touch feedback and themed viewport scrollbar.
+- Documents responsive layout, main navigation breakpoint, safe areas, motion and reduced-motion behaviour.
+- Existing architecture, data model, external services, browser capabilities, security and privacy sections retained.

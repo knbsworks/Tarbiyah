@@ -1,0 +1,9 @@
+Tarbiyah v2.3 · Explore Visual Integrity Fix
+
+- Replaced the Explore category <nav> with role=navigation on a div to avoid Tarbiyah's legacy global nav rules.
+- Restores the Explore header/title/close control and prevents category navigation from covering the top of the dialog.
+- Prevents the first Core content section from being clipped under the displaced rail.
+- Adds professional mobile side breathing room around Core/Worship/Knowledge/Tarbiyah pills.
+- Removes native grey browser button chrome from the desktop Explore trigger while keeping a Tarbiyah keyboard focus-visible treatment.
+- Keeps the rebuilt native What's New journal and records these fixes in the current release.
+- Settings and Atmosphere are unchanged.

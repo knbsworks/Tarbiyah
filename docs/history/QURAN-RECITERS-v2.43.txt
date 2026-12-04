@@ -1,0 +1,7 @@
+Tarbiyah Qurʾān v2.43
+
+- Expanded the Qurʾān reciter picker to 20 Quran.com / Quran Foundation recitation choices.
+- Preserved the original direct Alafasy, AbdulBaset Murattal and Al-Husary Murattal sources.
+- Additional recitations resolve chapter audio lazily from the official Quran.com chapter-recitation endpoint.
+- Added official chapter-reciter IDs to ayah timing lookup, with the existing QDC endpoint retained as a fallback.
+- The persistent bottom Apple-style player markup and sticky-app-runtime.js were not changed.

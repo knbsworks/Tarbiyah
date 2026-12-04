@@ -1,0 +1,8 @@
+Tarbiyah v2.23 — Reveal Front Restore + Daily Verse Below
+
+- Restored the compact pre-quote Ṣalāh Progress front: mosque icon, title, divider, and “Tap to reveal”.
+- Re-applied the vertically locked v2.18 alignment geometry on desktop and mobile.
+- Removed the quote from inside the flip card.
+- Added a text-only daily Qurʾānic reflection directly below the reveal band.
+- Each reflection includes Arabic, English meaning, and Qurʾān reference using Tarbiyah typography.
+- The selected verse is stable for the day and changes across dates.

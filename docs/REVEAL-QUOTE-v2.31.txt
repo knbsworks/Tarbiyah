@@ -1,0 +1,7 @@
+Tarbiyah v2.31
+
+- Preserved the existing masjid icon exactly.
+- Separated the reveal text into its own centered flex group with more space from the masjid icon.
+- Locked icon and text group to one shared vertical centerline.
+- Fixed Arabic quote top clipping by allowing glyph overflow and adding safe top breathing room.
+- No change to the 3D reveal behavior or quote cycling.

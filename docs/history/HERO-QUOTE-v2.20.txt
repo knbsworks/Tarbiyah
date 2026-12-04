@@ -1,0 +1,7 @@
+Tarbiyah v2.20 — Hero Daily Reflection
+
+- Removed the standalone Daily Guidance / quote card beneath the hero clock.
+- Ṣalāh Progress front now carries one concise English-only reflection that changes by day.
+- Kept the title and Tap to reveal action visible and responsive.
+- Removed the reflection from the reverse face so the back stays focused on prayer progress.
+- Removed the obsolete Daily Guidance runtime and its dedicated CSS block.

@@ -1,0 +1,6 @@
+Tarbiyah v2.30 — Reveal spacing + expanded reflections
+
+• Increased spacing between the four reveal-front elements without changing their shared vertical centerline.
+• Increased quote-to-band breathing room on desktop and mobile.
+• Expanded the click-to-cycle Qurʾānic reflection pool to 24 entries with varied lengths.
+• Existing masjid icon, 3D flip and Ṣalāh progress back face remain unchanged.

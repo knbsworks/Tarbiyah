@@ -1,0 +1,8 @@
+Qurʾān workspace v2.45
+- Rebuilt as a minimal Settings-style nested workspace.
+- Primary navigation reduced to Library, Saved, Playback and Sources.
+- Continue moved into Library; Preferences nested inside Playback.
+- Surah list has a dedicated vertical scroll chain.
+- Repeated per-Surah reciter/progress UI is visually removed in Qurʾān mode.
+- Reciter chooser is a nested right-pane with search and single-column rows.
+- Persistent bottom player remains untouched.

@@ -1,0 +1,18 @@
+Tarbiyah v2.14 — Unified Parent Panel Shell
+
+Settings, Explore and Atmosphere now consume the same shared outer-shell tokens from tarbiyah.css.
+
+Unified on desktop and mobile:
+- overlay shade and opacity
+- center alignment and viewport position
+- width / height envelope
+- screen-edge / safe-area gaps
+- background emerald shade
+- border tone and radius
+- outer shadow
+- opening/closing transform and timing
+- header height and padding
+- close-button geometry
+- scrollbar/scroll-lock behavior at the parent level
+
+Atmosphere keeps its own internal ambient preview and controls, but its parent shell is no longer a separate shade/geometry system.

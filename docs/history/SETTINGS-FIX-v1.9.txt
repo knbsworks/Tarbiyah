@@ -1,0 +1,12 @@
+TARBIYAH · SETTINGS v1.9
+Privacy Policy + Site Info integration
+
+- Rebuilt Privacy Policy and Site Info as native nested views inside Settings.
+- Removed the old standalone Privacy modal and the obsolete /private/site-info redirect runtime.
+- Preserved the Settings visual system: Tarbiyah fonts, compact spacing, emerald/gold surfaces, official cursor, internal scrolling and mobile edge gaps.
+- Added proper nested Back behaviour: Privacy Policy / Site Info -> Privacy & Site Info -> Settings categories on mobile.
+- Corrected privacy disclosure to include the essential first-party tarbiyah_visitor cookie used by the Cloudflare Worker entry gate.
+- Site Info now documents the actual app architecture, D1/localStorage data model, service worker, browser capabilities, external sources and security headers.
+- Terms of Use and Disclaimer remain unchanged.
+- Explore and Atmosphere designs remain untouched; only the stale Site Info subtitle was updated to match its new destination.
+- Service-worker cache bumped to settings-r9.

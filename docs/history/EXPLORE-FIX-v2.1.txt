@@ -1,0 +1,12 @@
+Tarbiyah v2.1 — Explore trigger integration fix
+
+Problem found:
+The desktop navbar Explore control was still wired to the legacy Quick Links dropdown via toggleNavLinks(event), so desktop users kept seeing the old Explore interface even though the rebuilt Explore workspace existed elsewhere in the DOM.
+
+Fix:
+- Desktop Explore now opens openExplorePanel(), the rebuilt responsive Explore workspace.
+- Removed the legacy Quick Links dropdown DOM from the desktop navbar.
+- Tablet and mobile continue to use the rebuilt Explore workspace.
+- Old closeNavLinks compatibility code is left harmlessly in place because a few legacy modules still call it; without the old dropdown DOM it simply no-ops.
+- Cache/build marker bumped to explore-r2.
+- Settings and Atmosphere were not redesigned in this fix.

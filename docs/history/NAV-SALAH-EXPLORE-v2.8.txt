@@ -1,0 +1,37 @@
+Tarbiyah Reference v2.8 — Navigation / Ṣalāh / Explore refinement
+7 September 2026
+
+Scope
+- Main desktop navigation hover/underline only.
+- Today’s Ṣalāh reveal motion only; existing v2.6 reveal content/surface retained.
+- Explore category navigation scroll-state behaviour.
+- What’s New release-row consistency.
+
+Changes
+1. Main navigation
+- Disabled the retired secondary ::before underline path.
+- Standardised Al-Yawm through Contact plus Atmosphere, Explore and Settings on one single 1px wordmark-style gold gradient line.
+- Hover now uses only a slight scale-up, subtle gold text/icon brightening and the single line.
+- Existing tile/glow/lift visuals are neutralised by the canonical navigation rule.
+
+2. Today’s Ṣalāh
+- Restored the original perspective-based 3D rotateX flip on the card.
+- Kept the current near-black emerald reveal background and the real five-prayer strip unchanged.
+
+3. What’s New
+- Latest three releases remain expanded without a plus control.
+- Every older release uses the same + disclosure control.
+- Archive rows now place the date in the right-most column consistently.
+- Added v7.1 release note for this refinement while preserving the full prior history.
+
+4. Explore category navigation
+- Replaced IntersectionObserver competition with a stable scroll-anchor tracker.
+- Smooth category jumps temporarily lock the selected category until the scroll settles.
+- Hover feedback is suppressed while the Explore content is actively scrolling so hover and active states do not fight each other.
+- Active state uses a stable, non-moving highlight.
+
+Unchanged
+- Settings layout and behaviour.
+- Explore parent-panel architecture/cards.
+- Atmosphere.
+- Prayer-time calculations.

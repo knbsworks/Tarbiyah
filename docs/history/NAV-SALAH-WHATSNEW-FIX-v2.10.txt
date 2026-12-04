@@ -1,0 +1,6 @@
+Tarbiyah v2.10
+
+- Today’s Ṣalāh keeps the 3D X-axis flip, while the reverse face reliably renders the near-black emerald prayer-times surface and all five daily prayers.
+- Every desktop nav destination now uses one identical, slightly thicker gold hover underline; the old higher-specificity primary-nav underline is explicitly superseded.
+- What’s New keeps only the latest release expanded. Every older release uses the same + archive row and keeps its date aligned on the right.
+- Service-worker/build markers bumped for cache-safe deployment.

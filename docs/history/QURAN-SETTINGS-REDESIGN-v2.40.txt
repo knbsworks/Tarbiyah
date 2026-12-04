@@ -1,0 +1,1 @@
+Qurʾān / Listen & Reflect rebuilt as a compact Settings-inspired workspace. Preserves all existing library, reciter, search, progress, saved/recent, repeat, translation, volume, speed, autoplay and sleep-timer functionality. Surahs remain in one horizontal rail. The persistent bottom Apple-style player is untouched.

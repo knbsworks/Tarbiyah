@@ -1,0 +1,22 @@
+Tarbiyah Settings v1.3 — interaction + official cursor fix
+
+Scope: Settings only. Explore and the standalone Atmosphere panel remain untouched.
+
+What was fixed
+- Rewired Settings click handling to the Settings dialog in capture phase, so the global modal click-through guard can continue stopping propagation without blocking Settings controls.
+- Kept backdrop closing isolated on the Settings overlay.
+- Moved Settings change/input delegation to the dialog itself for cleaner component ownership.
+- Added Settings-local delegated hover detection so the rebuilt Settings controls use the existing official Tarbiyah cursor without changing cursor behaviour elsewhere on the site.
+- Settings buttons and dynamically encountered controls now receive the same official gold dot + trailing ring hover expansion as the rest of Tarbiyah.
+- Raised the existing official cursor above the Settings overlay only while Settings is open, because the Settings workspace uses z-index 12000 while the site cursor normally uses 9998/9999.
+- Suppressed the native browser pointer over Settings controls on fine-pointer devices so the official Tarbiyah cursor remains the visible pointer.
+- Settings select/range/file/role=button controls are included in that Settings-local cursor interaction set, while touch-device behaviour remains unchanged.
+- Bumped the service-worker cache from settings-r2 to settings-r3 to prevent stale JS from masking the fix after deployment.
+
+Architecture rule preserved
+- The modal-system click-through protection was NOT removed or weakened. Settings now integrates correctly with it.
+
+Validation
+- JavaScript syntax checks passed.
+- Settings remains isolated to its own DOM/CSS/runtime.
+- Explore and Atmosphere runtime files unchanged in this release.

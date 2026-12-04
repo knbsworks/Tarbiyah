@@ -1,0 +1,29 @@
+Tarbiyah v2.5 · Explore + Settings Motion
+
+Scope
+-----
+This pass changes Explore alignment/navigation motion and Settings navigation motion only. Atmosphere itself is not redesigned.
+
+Explore
+-------
+• The desktop Explore utility is now structurally the same kind of navbar control as Atmosphere, preventing legacy Explore-specific CSS from shifting its icon or label.
+• The four mobile category pills (Core, Worship, Knowledge, Tarbiyah) use one equal-width grid with balanced left/right gutters.
+• What’s New is a true nested Explore page: forward = home slides left while What’s New slides in from the right; Back reverses it.
+• The Explore shell stays mounted during nested navigation, so there is no second popup or page jump.
+• Escape returns from What’s New before closing Explore.
+• prefers-reduced-motion is respected.
+
+Settings
+--------
+• All 8 Settings categories use one forward/back page-navigation language on phones and tablets.
+• Desktop keeps the two-pane Settings workspace and uses a restrained detail entrance rather than a full-screen slide.
+• Privacy Policy and Site Info use the same nested forward/back motion inside Privacy & Site Info.
+• Ordinary toggles, sliders, selects, install/export/import actions and confirmations remain immediate; they are not treated as navigation pages.
+
+Validation
+----------
+• No Atmosphere redesign.
+• No new duplicate IDs.
+• JavaScript syntax checked.
+• CSS parsed after changes.
+• Service-worker cache bumped for the new Explore/Settings motion assets.

@@ -1,0 +1,8 @@
+Qurʾān / Listen & Reflect v2.39
+- Rebuilt the section around one compact horizontal Surah rail.
+- Removed the large in-section “Tarbiyah Media Player” interface.
+- Retained its useful options as a curated Listening Tools deck: repeat, volume, translation, playback speed, auto-play, translation style and sleep timer.
+- Preserved Continue, Bookmark, Favourite, Saved/Recent, reciter selection, search, quick ranges and all content modes.
+- Moved full source/attribution text into a compact disclosure.
+- Persistent Apple-style bottom player was not modified.
+- Responsive layouts added for desktop, tablet and mobile.

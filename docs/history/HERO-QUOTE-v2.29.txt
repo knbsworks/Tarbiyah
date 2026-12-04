@@ -1,0 +1,6 @@
+Tarbiyah v2.29 — Reveal Front Alignment
+
+- Preserves the existing masjid emoji exactly.
+- Wraps masjid icon, Ṣalāh Progress, divider and Tap to reveal in one rigid centerline.
+- Uses one fixed flex line box on desktop and mobile so differing font baselines cannot shift visible elements vertically.
+- No change to the quote, 3D flip, or back-face progress behavior.

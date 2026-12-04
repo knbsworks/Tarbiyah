@@ -1,0 +1,9 @@
+Tarbiyah v2.2 · Explore + What's New refinement
+
+- Increased mobile/tablet horizontal breathing room around the Core / Worship / Knowledge / Tarbiyah category pills.
+- Rebuilt What's New as a native Explore detail view; it no longer opens the retired standalone bottom sheet.
+- Added Explore-native Back navigation, release count, filters, release cards and responsive mobile layout.
+- Updated the changelog with v6.6 (7 September 2026) covering the Settings, Privacy/Site Info and Explore rebuild work.
+- Updated visible current-release labels from v6.5 to v6.6.
+- Removed the old What's New modal markup and retired its JS runtime from the page/service-worker cache.
+- Settings and Atmosphere UI were not redesigned in this pass.

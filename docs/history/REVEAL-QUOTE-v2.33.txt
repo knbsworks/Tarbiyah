@@ -1,0 +1,6 @@
+Tarbiyah v2.33 — Reveal text center
+
+Removed the masjid icon from the Ṣalāh Progress reveal front.
+The remaining title, divider and “Tap to reveal” hint now form one centered text-only track with a shared geometric centerline on desktop and mobile.
+
+Quote cycling, 3D flipping and reverse-face Ṣalāh progress logic are unchanged.

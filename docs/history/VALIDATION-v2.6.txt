@@ -1,0 +1,9 @@
+Tarbiyah v2.6 validation
+- All public JavaScript asset files pass node --check.
+- HTML duplicate IDs: 0.
+- Top prayer cells: 6 in one grid (Tahajjud + five daily prayers).
+- Explore category pills: 4.
+- Install Tarbiyah uses native Explore card structure.
+- What’s New renders the full stored changelog, newest three expanded and older releases collapsible.
+- Mobile Explore content gets a real flex height and category jumps use scroller-relative geometry.
+- Today’s Salah reveal uses a near-black surface and shows the five prayer-time pills.

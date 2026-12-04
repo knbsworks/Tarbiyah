@@ -1,0 +1,9 @@
+Tarbiyah v2.8 validation
+
+- JavaScript syntax: PASS (all public/assets/js files + service-worker.js)
+- CSS parse: PASS (tarbiyah.css, explore.css, settings.css; 0 parser errors)
+- HTML duplicate IDs: PASS (0 duplicates)
+- What’s New renderer: latest 3 expanded; all older entries receive + disclosure; date is right-most archive field
+- Explore category tracking: scroll listener + RAF; no IntersectionObserver state competition
+- Ṣalāh reveal: preserve-3d + rotateX restored; current dark prayer content retained
+- Service worker cache marker bumped: explore-r10 / whatsnew-r8 / nav-r5 / salah-r3

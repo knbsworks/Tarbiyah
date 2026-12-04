@@ -1,0 +1,8 @@
+Qurʾān / Listen & Reflect rebuilt as a nested Settings-style workspace.
+
+- Main options live in a left navigation rail and open in the large right pane.
+- Library has its own nested split: Surahs scroll vertically on the left; selected item, reciter and play action appear on the right.
+- Continue, Saved & Recent, Listening, Preferences and Sources are dedicated panes.
+- Mobile uses a compact horizontal section rail and swaps the Surah list for the selected-item inspector after selection.
+- Existing Qurʾān options remain available.
+- Persistent Apple-style bottom player was not edited.

@@ -1,0 +1,8 @@
+Tarbiyah v2.4
+
+- Added Tahajjud to the desktop prayer rail using the start of the preferred last third of the night (Maghrib-to-Fajr calculation).
+- Increased Contact → Atmosphere separation to three times the previous spacer width.
+- Consolidated desktop hover presentation for all 14 main navigation destinations into one restrained Tarbiyah interaction.
+- Simplified Explore → What’s New to the three most recent releases with at most three concise notes each; removed filter chrome.
+- Gave the Today’s Ṣalāh reveal side a solid emerald/gold Tarbiyah surface so it no longer reads as empty/transparent.
+- Settings and Atmosphere panel design remain unchanged.

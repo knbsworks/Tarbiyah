@@ -1,0 +1,9 @@
+Tarbiyah v2.10 validation
+
+- All JavaScript assets: syntax check passed.
+- HTML duplicate IDs: 0.
+- CSS parser errors: 0.
+- Playwright desktop validation passed:
+  * Today’s Ṣalāh reverse face shows Fajr, Ẓuhr, ʿAṣr, Maghrib and ʿIshāʾ after the 3D flip.
+  * All primary/Atmosphere/Explore/Settings hover accents resolve to the same 2px gold gradient line.
+  * What’s New: 1 latest open release, every older release uses a + details row, and dates align right.

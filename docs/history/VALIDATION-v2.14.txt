@@ -1,0 +1,16 @@
+Tarbiyah v2.14 validation
+
+settings.css: CSS parse errors = 0
+explore.css: CSS parse errors = 0
+atmosphere.css: CSS parse errors = 0
+tarbiyah.css: CSS parse errors = 0
+settings.css: !important count = 0
+explore.css: !important count = 0
+atmosphere.css: !important count = 0
+index.html duplicate IDs = 0
+Shared shell tokens present = True
+settings.css: consumes shared shell = True
+explore.css: consumes shared shell = True
+atmosphere.css: consumes shared shell = True
+Atmosphere scroll lock integrated = True
+All JavaScript syntax checks passed.

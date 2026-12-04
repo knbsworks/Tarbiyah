@@ -1,0 +1,31 @@
+Tarbiyah v37 — Official Ready Build
+
+Purpose
+- Final deployment-oriented cleanup and verification pass after the unified modal system.
+- Keep Tarbiyah visually the same in identity, while making the code package cleaner, modal layers more consistent, and mobile/desktop behavior safer.
+
+Main code cleanup
+- Consolidated the previous CSS override stack into one production stylesheet: public/assets/css/tarbiyah.css.
+- Removed old split/versioned CSS files from the deploy package.
+- Renamed versioned runtime files to clean production names:
+  - mobile-navigation.js
+  - viewport-safety.js
+  - modal-system.js
+- Removed stale hamburger/mobile-menu references from the live package.
+- Removed direct browser alert()/confirm() usage from app runtime files; notification and confirmation now use Tarbiyah-styled toast/mini-dialog helpers instead.
+- Kept the Cloudflare Worker + public static asset structure intact.
+
+UI/layer hardening
+- All major modal/sheet/overlay close buttons were tested for click/tap priority.
+- The modal system prevents tap-through/click-through on open layers.
+- Closed overlays are inert with pointer-events disabled.
+- Prayer dial, name-edit/welcome, legal modals, settings, explore, weather, scholar overlays and combo overlays were rechecked.
+- Mobile bottom navigation and sticky audio player offset behavior retained.
+
+Service worker
+- Cache updated to: tarbiyah-shell-official-v37.
+- Cached asset list now points to the clean consolidated CSS and renamed runtime JS files.
+
+Deployment
+- Deploy from this folder with:
+  npx wrangler@latest deploy

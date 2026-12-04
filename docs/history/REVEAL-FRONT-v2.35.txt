@@ -1,0 +1,5 @@
+Tarbiyah v2.35 — Reveal front
+
+- Restored the original masjid emoji as a detached element.
+- The icon is positioned independently from the centered text track so emoji font metrics cannot affect alignment.
+- Enlarged Tap to reveal while preserving the canonical text centerline.

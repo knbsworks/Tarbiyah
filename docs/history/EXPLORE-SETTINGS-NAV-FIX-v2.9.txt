@@ -1,0 +1,7 @@
+Tarbiyah v2.9 · Desktop Settings + Explore Install + Nav Gap
+
+- Desktop Settings main categories no longer inherit the mobile slide/dim state.
+- Desktop Settings stays a static two-pane workspace; nested Privacy/Site Info motion remains.
+- Install Tarbiyah now uses the exact same Explore card component as every sibling destination.
+- Desktop Contact → Atmosphere separator widened from 36px to 108px (3×).
+- Service-worker/build markers bumped for cache-safe deployment.

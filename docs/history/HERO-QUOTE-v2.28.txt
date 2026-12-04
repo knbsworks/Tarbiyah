@@ -1,0 +1,7 @@
+Tarbiyah v2.28 — Reveal Alignment + Interactive Reflection
+
+- The daily Qurʾānic reflection now advances to the next curated verse when clicked/tapped.
+- Keyboard users can change the reflection with Enter or Space.
+- The initial reflection remains date-based, then cycles without repeating immediately.
+- The mosque icon, Ṣalāh Progress, divider and Tap to reveal are each locked to the full band height and vertically centered using one shared flex geometry on desktop and mobile.
+- No change to the existing 3D flip/back-face behavior.

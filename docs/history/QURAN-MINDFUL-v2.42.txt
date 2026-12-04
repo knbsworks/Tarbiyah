@@ -1,0 +1,8 @@
+v2.42 · Qurʾān Mindful Workspace
+
+- Fixed the Surah library scroll chain so the Surah list owns a reliable vertical scroll area.
+- Reduced repeated headings, helper text and redundant shortcuts.
+- Tightened the nested Settings-style hierarchy and selected-Surah inspector.
+- Added quiet loading/playing/error status feedback, keyboard list navigation and predictable scroll reset on filters/ranges.
+- Preserved all existing Listen & Reflect functions and the persistent bottom Apple-style player unchanged.
+- Reworked desktop/tablet/mobile sizing so the workspace stays compact and internally scrollable.

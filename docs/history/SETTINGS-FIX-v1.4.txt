@@ -1,0 +1,9 @@
+Tarbiyah Settings v1.4 — Responsive polish
+
+- Keeps the main Tarbiyah page scrollbar visible when Settings opens and locks the page position without changing document width.
+- Adds professional screen-edge breathing room on phones, including safe-area insets.
+- Uses Tarbiyah typography throughout Settings: Cormorant Garamond for readable copy, Cinzel for UI labels/actions, KFGQPC/Amiri for Arabic.
+- Rebuilds switches as clean 44px touch targets with a compact 50x28 visual track and balanced thumb geometry for mobile.
+- Replaces the technical Settings overview with calmer Tarbiyah-specific copy.
+- Explore and the standalone Atmosphere panel are unchanged.
+- Service-worker cache bumped to settings-r4.

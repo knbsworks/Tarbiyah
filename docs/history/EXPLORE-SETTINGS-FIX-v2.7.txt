@@ -1,0 +1,7 @@
+Tarbiyah v2.7
+
+- What’s New nested Explore motion now uses opaque sliding pages so the home content never shows through during the transition.
+- Explore content frame changed from absolute-page stacking to a one-cell grid page frame for more stable mobile height and scrolling.
+- Mobile Explore content receives an explicit flex height/min-height contract to prevent empty/collapsed destination areas.
+- Desktop parent Settings category switching is immediate; mobile category navigation and nested Privacy Policy / Site Info motion remain unchanged.
+- Build/cache markers bumped.

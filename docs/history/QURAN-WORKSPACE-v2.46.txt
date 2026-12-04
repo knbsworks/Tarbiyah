@@ -1,0 +1,7 @@
+Qurʾān workspace v2.46
+- Rebuilt main destinations with explicit Settings-style pane navigation.
+- Reciter selection now opens as a full nested slide page with Back navigation.
+- Surah library remains a guaranteed independent vertical scroll area.
+- Separated Qurʾān row CSS from Duʿāʾ/Reminder card CSS to remove abnormal mixed layouts.
+- Saved and Playback retain nested left-navigation + right-content structure.
+- Persistent bottom Apple-style player intentionally untouched.

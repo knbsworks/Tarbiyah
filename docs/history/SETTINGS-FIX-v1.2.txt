@@ -1,0 +1,24 @@
+Tarbiyah Settings v1.2 — layout isolation fix
+
+Scope: Settings only. The standalone Explore and Atmosphere navbar panels are untouched.
+
+What was fixed
+- Removed the Settings category navigator from the global <nav> element cascade by using an isolated role=navigation container.
+- Added defensive component-level layout resets so global site-navbar CSS cannot turn the Settings category list into a fixed horizontal bar.
+- Restored the intended desktop/tablet two-pane Settings layout and visible Settings header.
+- Prevented category labels from collapsing into one-letter columns.
+- Kept the mobile single-pane category/detail flow.
+- Restored the original visible action names “Launch a Meteor Now” and “Reset to Default”.
+- Preserved all 8 original Settings categories and all original controls/options.
+- Bumped the service-worker shell cache to settings-r2 so the corrected Settings CSS is not masked by the prior cached version.
+
+Validation
+- 8 categories / 8 detail views
+- 13 prayer calculation methods preserved
+- All original Settings control/action labels present
+- 0 duplicate HTML IDs
+- 0 inline styles in rebuilt Settings
+- 0 inline event handlers in rebuilt Settings
+- 0 !important rules in settings.css
+- JavaScript syntax checks passed
+- CSS parser errors: 0

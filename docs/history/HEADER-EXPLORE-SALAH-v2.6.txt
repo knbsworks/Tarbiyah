@@ -1,0 +1,7 @@
+Tarbiyah v2.6
+- Six prayer cells fixed to one row: Tahajjud, Fajr, Zuhr, Asr, Maghrib, Isha.
+- Canonical navbar hover replaced by a thin gold underline + slight scale only.
+- Explore utility geometry normalized.
+- What’s New restores the full changelog; recent 3 are open, older releases are compact collapsible entries.
+- Install Tarbiyah is visually normalized as a native Explore card, including mobile.
+- Today’s Salah reveal shows the real five-prayer bar on a near-black emerald surface.

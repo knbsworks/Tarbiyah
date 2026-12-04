@@ -1,0 +1,15 @@
+Tarbiyah v2.5 validation
+========================
+JavaScript syntax: PASS (14 asset files checked with node --check)
+HTML duplicate IDs: PASS (0)
+Settings categories: PASS (8)
+Nested Settings information pages: PASS (2: Privacy Policy, Site Info)
+Explore mobile category pills: PASS (4 equal-grid destinations)
+What’s New nested-page structure: PASS
+Explore navbar structural normalization: PASS
+settings.css parser errors: 0
+explore.css parser errors: 0
+settings.css !important rules: 0
+explore.css !important rules: 0
+Service-worker cache: settings-r12 / explore-r7 / whatsnew-r5 / nav-r3
+Atmosphere redesign: NOT TOUCHED

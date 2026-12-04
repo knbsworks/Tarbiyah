@@ -1,0 +1,12 @@
+Tarbiyah v2.11 validation
+
+- JavaScript syntax: PASS (all public/assets/js/*.js and src/index.js)
+- CSS parse: PASS (tinycss2; explore.css and tarbiyah.css)
+- HTML duplicate IDs: 0
+- Explore Install nested page: 1
+- Explore install action cards: 1
+- Explore install action no longer calls legacy install modal: PASS
+- Contact -> Atmosphere separator: 216px on desktop rule
+- explore.css !important count: 0
+- Service worker cache: explore-r12 / nav-r8
+- Browser visual smoke test could not be run in this environment because local/file navigation is administrator-blocked; structural and parser validation completed instead.
