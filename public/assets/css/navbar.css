@@ -1,0 +1,194 @@
+/* Tarbiyah v2.49 — canonical desktop navigation (min-width:1181px)
+   One flex row, one cell geometry, two groups:
+   [ 12 section links — share all free width equally ] | [ 4 utilities — fixed width, right-aligned ]
+   No hard-coded grid track list, so it cannot wrap or overflow at any browser zoom level (50%–200%).
+   Loaded LAST; supersedes the stacked r19/r18/v2.x desktop overrides in tarbiyah.css. */
+@media (min-width:1181px){
+  :root{
+    --nav-cell-h:58px;
+    --nav-icon:22px;
+    --nav-gold:#c9a84c;
+    --nav-gold-hi:#efd27a;
+    --nav-label:rgba(240,230,206,.92);
+    --nav-util-w:clamp(80px,5.1vw,98px);
+  }
+
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links{
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:0!important;
+    height:var(--nav-cell-h)!important;
+    grid-template-columns:none!important;
+    overflow:visible!important;
+  }
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li{
+    display:flex!important;
+    align-items:stretch!important;
+    height:var(--nav-cell-h)!important;
+    margin:0!important;
+    padding:0!important;
+    min-width:0!important;
+    width:auto!important;
+  }
+
+  /* ── groups ─────────────────────────────── */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.book-primary-item{
+    flex:1 1 0!important;
+    max-width:150px!important;
+    min-width:60px!important;
+  }
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-products-item{display:flex!important;margin-right:clamp(12px,1.6vw,30px)!important;} /* never hidden; keeps a clear gap before the divider */
+
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-util-separator{
+    flex:0 0 1px!important;
+    width:1px!important;
+    margin:0 clamp(12px,1.6vw,30px) 0 auto!important;   /* auto = pushes utilities to the right edge */
+    align-self:center!important;
+    height:30px!important;
+    min-height:0!important;
+    background:rgba(201,168,76,.32)!important;
+    border:0!important;
+    box-shadow:none!important;
+  }
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-util-separator::before,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-util-separator::after{display:none!important;content:none!important;}
+
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-util,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-icon{
+    flex:0 0 var(--nav-util-w)!important;
+    width:var(--nav-util-w)!important;
+  }
+
+  /* ── one cell for every item: icon over label ── */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button{
+    position:relative!important;
+    box-sizing:border-box!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:5px!important;
+    width:100%!important;
+    height:100%!important;
+    min-height:0!important;
+    margin:0!important;
+    padding:0 4px!important;
+    border:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+    color:var(--nav-label)!important;
+    font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif!important;
+    font-size:clamp(.72rem,.52rem + .24vw,.82rem)!important;
+    font-weight:700!important;
+    letter-spacing:.02em!important;
+    line-height:1!important;
+    text-align:center!important;
+    text-decoration:none!important;
+    white-space:nowrap!important;
+    cursor:pointer;
+    transform:none!important;
+    -webkit-tap-highlight-color:transparent;
+  }
+
+  /* icons: identical size, identical stroke, same optical axis */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a > svg,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button > svg{
+    display:block!important;
+    flex:0 0 var(--nav-icon)!important;
+    width:var(--nav-icon)!important;
+    height:var(--nav-icon)!important;
+    min-width:var(--nav-icon)!important;
+    max-width:var(--nav-icon)!important;
+    margin:0!important;
+    padding:0!important;
+    overflow:visible!important;
+    color:var(--nav-gold)!important;
+    stroke:currentColor!important;
+    stroke-width:1.8!important;
+    stroke-linecap:round!important;
+    stroke-linejoin:round!important;
+    fill:none!important;
+    transform:none!important;
+  }
+  /* Atmosphere keeps its own multi-colour artwork */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-atmosphere-desktop > button > svg{stroke:none!important;stroke-width:initial!important;}
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-atmosphere-desktop > button > svg *{vector-effect:none;}
+
+  /* labels */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a > span,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button > span{
+    display:block!important;
+    max-width:100%!important;
+    margin:0!important;
+    padding:0!important;
+    height:auto!important;
+    line-height:1.1!important;
+    font:inherit!important;
+    color:inherit!important;
+    letter-spacing:inherit!important;
+    overflow:visible;
+  }
+
+  /* hover / active: gold, one hairline under the cell */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a::after,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button::after{
+    content:""!important;
+    display:block!important;
+    position:absolute!important;
+    left:22%!important;right:22%!important;bottom:0!important;
+    height:1px!important;width:auto!important;
+    background:linear-gradient(90deg,transparent,var(--nav-gold-hi),transparent)!important;
+    opacity:0;
+    transform:scaleX(.4)!important;
+    transition:opacity .2s ease,transform .25s ease;
+  }
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a:hover,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button:hover,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a.nav-active,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a:focus-visible,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button:focus-visible{color:var(--nav-gold-hi)!important;}
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a:hover > svg,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a.nav-active > svg,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button:hover > svg:not(.x),
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a:focus-visible > svg{color:var(--nav-gold-hi)!important;}
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a:hover::after,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button:hover::after,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a.nav-active::after,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a:focus-visible::after,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button:focus-visible::after{opacity:1;transform:scaleX(1)!important;}
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a:focus-visible,
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button:focus-visible{outline:1px solid rgba(239,210,122,.55);outline-offset:-3px;}
+
+  /* ── group hairlines: Today | Worship & practice | Knowledge ── */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.book-primary-item{position:relative!important;}
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.nav-group-start::before{
+    content:""!important;
+    position:absolute!important;
+    left:0!important;top:50%!important;
+    width:1px!important;height:28px!important;
+    transform:translateY(-50%)!important;
+    background:linear-gradient(180deg,transparent,rgba(201,168,76,.30) 30%,rgba(201,168,76,.30) 70%,transparent)!important;
+    pointer-events:none;
+  }
+
+  /* active section: brighter label + slightly bolder underline */
+  html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a.nav-active::after{
+    left:28%!important;right:28%!important;height:2px!important;border-radius:2px 2px 0 0;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a::after,
+    html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button::after{transition:none!important;}
+  }
+
+  /* tighter ranges (browser zoom ≥125 % on a 1080p screen, ≈1181–1500px) */
+  @media (max-width:1620px){
+    :root{--nav-icon:20px;--nav-util-w:82px;}
+    html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > a,
+    html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li > button{padding:0 2px!important;gap:4px!important;font-size:.72rem!important;letter-spacing:.01em!important;}
+    html body #mainNav#mainNav ul.nav-links.nav-links.nav-links > li.book-primary-item{min-width:54px!important;}
+  }
+}

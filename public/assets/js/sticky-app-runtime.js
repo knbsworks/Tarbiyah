@@ -401,15 +401,68 @@ function renderSalahDailyVerse(){
   if(en) en.textContent=`“${verse.en}”`;
   if(ref) ref.textContent=verse.ref;
 }
-function cycleSalahDailyVerse(){
-  salahQuoteOffset=(salahQuoteOffset+1)%SALAH_DAILY_VERSES.length;
+/* v2.49 · "Ink-to-light" quote transition
+   leave  : old verse blurs, lifts 6px and fades (~340ms)
+   swap   : text replaced while invisible; container height eases to the new verse
+   enter  : Arabic → English → reference arrive 120ms apart, then one gold hairline settles under them
+   auto   : advances every 12s; paused on hover/focus, hidden tab, flipped card, and for reduced-motion users */
+const SALAH_QUOTE_AUTO_MS=12000;
+let salahQuoteBusy=false, salahQuoteAutoTimer=null;
+function salahQuoteReducedMotion(){
+  try{ return window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(_e){ return false; }
+}
+function cycleSalahDailyVerse(opts){
+  const auto=!!(opts&&opts.auto===true);
   const quote=document.getElementById('salahDailyQuote');
-  if(quote){
-    quote.classList.remove('is-changing');
-    void quote.offsetWidth;
-    quote.classList.add('is-changing');
+  if(salahQuoteBusy) return;
+  if(!quote){
+    salahQuoteOffset=(salahQuoteOffset+1)%SALAH_DAILY_VERSES.length;
+    renderSalahDailyVerse();
+    return;
   }
-  renderSalahDailyVerse();
+  salahQuoteBusy=true;
+  const reduced=salahQuoteReducedMotion();
+  // Screen readers: announce taps, stay silent for automatic changes.
+  quote.setAttribute('aria-live',auto?'off':'polite');
+  quote.classList.remove('is-entering','is-changing');
+  quote.style.height=quote.offsetHeight+'px';          // freeze height so nothing below jumps
+  quote.classList.add('is-leaving');
+
+  setTimeout(function(){
+    const oldH=parseFloat(quote.style.height)||quote.offsetHeight;
+    salahQuoteOffset=(salahQuoteOffset+1)%SALAH_DAILY_VERSES.length;
+    renderSalahDailyVerse();
+    quote.style.height='auto';
+    const newH=quote.offsetHeight;
+    quote.style.height=oldH+'px';
+    void quote.offsetHeight;
+    if(!reduced && Math.abs(newH-oldH)>1){
+      quote.style.transition='height .5s cubic-bezier(.16,1,.3,1)';
+    }
+    quote.style.height=newH+'px';
+    quote.classList.remove('is-leaving');
+    void quote.offsetWidth;
+    quote.classList.add('is-entering');
+    setTimeout(function(){
+      quote.classList.remove('is-entering');
+      quote.style.height='';
+      quote.style.transition='';
+      quote.setAttribute('aria-live','polite');
+      salahQuoteBusy=false;
+    },reduced?260:1150);
+  },reduced?160:360);
+  scheduleSalahQuoteAuto();
+}
+function scheduleSalahQuoteAuto(){
+  clearTimeout(salahQuoteAutoTimer);
+  if(salahQuoteReducedMotion()) return;                 // no unprompted motion/content change
+  salahQuoteAutoTimer=setTimeout(function tick(){
+    const quote=document.getElementById('salahDailyQuote');
+    const flip=document.getElementById('adhanFlipCard');
+    const paused=document.hidden||!quote||quote.matches(':hover')||quote.matches(':focus-visible')||(flip&&flip.classList.contains('flipped'));
+    if(paused){ salahQuoteAutoTimer=setTimeout(tick,2500); return; }
+    cycleSalahDailyVerse({auto:true});
+  },SALAH_QUOTE_AUTO_MS);
 }
 function updateAdhanPrayerSummary(forcedCount){
   let count=Number.isFinite(forcedCount)?forcedCount:0;
@@ -430,13 +483,14 @@ function updateAdhanPrayerSummary(forcedCount){
 (function bindSalahDailyQuote(){
   const quote=document.getElementById('salahDailyQuote');
   if(!quote)return;
-  quote.addEventListener('click',cycleSalahDailyVerse);
+  quote.addEventListener('click',function(){cycleSalahDailyVerse();});
   quote.addEventListener('keydown',function(e){
     if(e.key==='Enter'||e.key===' '){
       e.preventDefault();
       cycleSalahDailyVerse();
     }
   });
+  scheduleSalahQuoteAuto();
   quote.addEventListener('animationend',function(){quote.classList.remove('is-changing');});
 })();
 

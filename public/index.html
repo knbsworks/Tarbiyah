@@ -73,6 +73,7 @@
 <link href="/assets/css/explore.css" rel="stylesheet"/>
 <link href="/assets/css/atmosphere.css" rel="stylesheet"/>
 <link href="/assets/css/daily-prayers.css?v=r5" rel="stylesheet"/>
+<link href="/assets/css/navbar.css?v=r2" rel="stylesheet"/>
 
 
 
@@ -131,19 +132,20 @@
 </svg>
 </button>
 <ul class="nav-links" role="list">
-<!-- Primary: sections -->
+<!-- Same order as the page sections: Today · Worship · Time · Knowledge -->
 <li class="book-primary-item"><a href="#yawm"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M4 15.7h16"></path><path d="M6.3 18.7h11.4"></path><path d="M7.4 15.7a4.6 4.6 0 0 1 9.2 0"></path><path d="M12 3.6v2.15M5.8 6.2l1.55 1.55M18.2 6.2l-1.55 1.55M3.7 11.2h2.2M18.1 11.2h2.2"></path></svg><span class="book-nav-label">Al-Yawm</span></a></li>
 <li class="book-primary-item"><a href="#daily-prayers"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M4 18.4h16M6.4 18.4v-5.2h11.2v5.2M8.3 13.2a3.7 3.7 0 0 1 7.4 0M12 5.2v3M7.7 7l1.5 1.6M16.3 7l-1.5 1.6"></path></svg><span class="book-nav-label">Prayers</span></a></li>
-<li class="book-primary-item"><a href="#listen"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M3.7 5.4c3-.9 5.65-.35 8.3 1.55v12.1c-2.65-1.9-5.3-2.45-8.3-1.55z"></path><path d="M20.3 5.4c-3-.9-5.65-.35-8.3 1.55v12.1c2.65-1.9 5.3-2.45 8.3-1.55z"></path><path d="M12 6.95v12.1"></path><path d="M6.3 8.6c1.35-.16 2.55.08 3.7.72M17.7 8.6c-1.35-.16-2.55.08-3.7.72"></path></svg><span class="book-nav-label">Qurʾān</span></a></li>
+<li class="book-primary-item nav-group-start"><a href="#listen"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M3.7 5.4c3-.9 5.65-.35 8.3 1.55v12.1c-2.65-1.9-5.3-2.45-8.3-1.55z"></path><path d="M20.3 5.4c-3-.9-5.65-.35-8.3 1.55v12.1c2.65-1.9 5.3-2.45 8.3-1.55z"></path><path d="M12 6.95v12.1"></path><path d="M6.3 8.6c1.35-.16 2.55.08 3.7.72M17.7 8.6c-1.35-.16-2.55.08-3.7.72"></path></svg><span class="book-nav-label">Qurʾān</span></a></li>
 <li class="book-primary-item"><a href="#dhikr"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M17.7 17.2a7.4 7.4 0 1 0-11.4 0"></path><circle cx="12" cy="4.55" r="1.1"></circle><circle cx="17.2" cy="6.7" r="1.1"></circle><circle cx="19.35" cy="11.9" r="1.1"></circle><circle cx="16.7" cy="16.55" r="1.1"></circle><circle cx="7.3" cy="16.55" r="1.1"></circle><circle cx="4.65" cy="11.9" r="1.1"></circle><circle cx="6.8" cy="6.7" r="1.1"></circle><path d="M16.7 17.65 19 20M19 20l1.35-1.35M19 20l-.1 1.7"></path></svg><span class="book-nav-label">Dhikr</span></a></li>
 <li class="book-primary-item"><a href="#dua"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M11.9 20.1c-3.85 0-6.55-2.45-6.55-6.1V9.3c0-1.05.58-1.75 1.4-1.75s1.4.67 1.4 1.7v3.35"></path><path d="M8.15 12.6V7.1c0-1.05.58-1.77 1.42-1.77S11 6.03 11 7.08v5.02"></path><path d="M11 12.1V6.3c0-1.05.58-1.78 1.43-1.78s1.42.72 1.42 1.78v5.9"></path><path d="M13.85 12.2V7.35c0-1.05.58-1.78 1.43-1.78s1.42.72 1.42 1.78v5.1"></path><path d="M16.7 12.45V9.65c0-1.02.57-1.72 1.4-1.72s1.4.7 1.4 1.72V14c0 3.65-2.8 6.1-7.6 6.1Z"></path></svg><span class="book-nav-label">Duʿāʾ</span></a></li>
 <li class="book-primary-item"><a href="#counter"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><rect height="15.8" rx="3" width="12" x="6" y="4.1"></rect><rect height="3.3" rx="1" width="6.6" x="8.7" y="6.8"></rect><circle cx="12" cy="14.8" r="2.2"></circle><path d="M12 13.55v2.5M10.75 14.8h2.5"></path></svg><span class="book-nav-label">Tasbīḥ</span></a></li>
 <li class="book-primary-item"><a href="#hasanat"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M12 20.2c-4.15-2.3-7.1-5.1-7.1-8.75A4.05 4.05 0 0 1 12 8.8a4.05 4.05 0 0 1 7.1 2.65c0 3.65-2.95 6.45-7.1 8.75Z"></path><path d="M12 3.7v2.2M7.65 5.15l1.2 1.55M16.35 5.15l-1.2 1.55"></path></svg><span class="book-nav-label">Hasanāt</span></a></li>
-<li class="book-primary-item"><a href="#fasting"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M15.65 4.15a7.7 7.7 0 1 0 4.15 11.95 8.35 8.35 0 0 1-4.15-11.95Z"></path><path d="m18.2 5.25.55 1.18 1.27.16-.94.86.26 1.25-1.14-.66-1.14.66.26-1.25-.94-.86 1.27-.16Z"></path></svg><span class="book-nav-label">Fasting</span></a></li>
+<li class="book-primary-item nav-group-start"><a href="#fasting"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M15.65 4.15a7.7 7.7 0 1 0 4.15 11.95 8.35 8.35 0 0 1-4.15-11.95Z"></path><path d="m18.2 5.25.55 1.18 1.27.16-.94.86.26 1.25-1.14-.66-1.14.66.26-1.25-.94-.86 1.27-.16Z"></path></svg><span class="book-nav-label">Fasting</span></a></li>
 <li class="book-primary-item"><a href="#hijri"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><rect height="14.4" rx="2.2" width="16" x="4" y="5.2"></rect><path d="M7.5 3.7v3M16.5 3.7v3M4 9.25h16"></path><path d="M15 11.9a3.45 3.45 0 1 0 1.9 5.3 3.75 3.75 0 0 1-1.9-5.3Z"></path></svg><span class="book-nav-label">Hijri</span></a></li>
-<li class="book-primary-item"><a href="#learn"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M4 5.6c2.8-.7 5.4-.15 8 1.6v11.25c-2.6-1.75-5.2-2.3-8-1.6z"></path><path d="M20 5.6c-2.8-.7-5.4-.15-8 1.6v11.25c2.6-1.75 5.2-2.3 8-1.6z"></path><path d="M12 7.2v11.25"></path><path d="m18 3.9.35.75.82.1-.6.55.16.8-.73-.42-.73.42.16-.8-.6-.55.82-.1Z"></path></svg><span class="book-nav-label">Learn</span></a></li>
+<li class="book-primary-item nav-group-start"><a href="#learn"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><path d="M4 5.6c2.8-.7 5.4-.15 8 1.6v11.25c-2.6-1.75-5.2-2.3-8-1.6z"></path><path d="M20 5.6c-2.8-.7-5.4-.15-8 1.6v11.25c2.6-1.75 5.2-2.3 8-1.6z"></path><path d="M12 7.2v11.25"></path><path d="m18 3.9.35.75.82.1-.6.55.16.8-.73-.42-.73.42.16-.8-.6-.55.82-.1Z"></path></svg><span class="book-nav-label">Learn</span></a></li>
 <li class="book-primary-item"><a href="#scholars"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewbox="0 0 24 24"><circle cx="12" cy="8" r="2.8"></circle><path d="M7.35 19.4v-1.15c0-2.55 2.08-4.6 4.65-4.6s4.65 2.05 4.65 4.6v1.15"></path><path d="M5 5.2h4M15 5.2h4M6.2 5.2v2.2M17.8 5.2v2.2"></path><path d="M8.5 19.4h7"></path></svg><span class="book-nav-label">Scholars</span></a></li>
 <li class="book-primary-item nav-products-item"><a href="#products" aria-label="Products by KnB's"><svg aria-hidden="true" class="book-nav-icon" fill="none" viewBox="0 0 24 24"><rect x="4" y="4" width="6.2" height="6.2" rx="1.2"></rect><rect x="13.8" y="4" width="6.2" height="6.2" rx="1.2"></rect><rect x="4" y="13.8" width="6.2" height="6.2" rx="1.2"></rect><rect x="13.8" y="13.8" width="6.2" height="6.2" rx="1.2"></rect></svg><span class="book-nav-label">Products</span></a></li>
+<!-- Utilities -->
 <li aria-hidden="true" class="nav-util-separator"></li>
 <li class="nav-util nav-atmosphere-desktop">
 <button aria-label="Atmosphere" class="nav-action-btn nav-atmosphere-action" onclick="openWeather()" title="Atmosphere" type="button">
@@ -156,7 +158,6 @@
 <span class="book-util-label">Atmosphere</span>
 </button>
 </li>
-<!-- Explore — opens the rebuilt Tarbiyah Explore workspace -->
 <li class="nav-util nav-explore" id="navExploreIcon">
 <button aria-controls="exploreOverlay" aria-expanded="false" aria-haspopup="dialog" aria-label="Explore Tarbiyah" class="nav-action-btn nav-explore-action" onclick="openExplorePanel()" title="Explore" type="button">
 <svg aria-hidden="true" class="book-utility-icon" fill="none" height="19" viewbox="0 0 24 24" width="19" xmlns="http://www.w3.org/2000/svg">
@@ -166,7 +167,7 @@
 <span class="book-util-label">Explore</span>
 </button>
 </li>
-<li class="nav-util nav-contact-desktop"><a aria-label="Contact" class="nav-action-btn nav-contact-action" href="#contact" title="Contact"><svg aria-hidden="true" class="book-utility-icon" fill="none" viewbox="0 0 24 24"><path d="M4.2 5.5h15.6a1.8 1.8 0 0 1 1.8 1.8v9.4a1.8 1.8 0 0 1-1.8 1.8H4.2a1.8 1.8 0 0 1-1.8-1.8V7.3a1.8 1.8 0 0 1 1.8-1.8Z"></path><path d="m4 7 8 6 8-6"></path><path d="m4.5 17 5.1-4M19.5 17l-5.1-4"></path></svg><span class="book-util-label">Contact</span></a></li>
+<li class="nav-util nav-contact-desktop"><a aria-label="Contact" class="nav-action-btn nav-contact-action" href="#contact" title="Contact"><svg aria-hidden="true" class="book-utility-icon" fill="none" height="19" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="19" xmlns="http://www.w3.org/2000/svg"><path d="M4.2 5.5h15.6a1.8 1.8 0 0 1 1.8 1.8v9.4a1.8 1.8 0 0 1-1.8 1.8H4.2a1.8 1.8 0 0 1-1.8-1.8V7.3a1.8 1.8 0 0 1 1.8-1.8Z"></path><path d="m4 7 8 6 8-6"></path><path d="m4.5 17 5.1-4M19.5 17l-5.1-4"></path></svg><span class="book-util-label">Contact</span></a></li>
 <li class="nav-icon" id="navSettingsIcon">
 <a aria-expanded="false" aria-label="Settings" class="nav-settings-trigger" href="#" onclick="openSettings();return false;">
 <svg aria-hidden="true" class="book-utility-icon" fill="none" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">

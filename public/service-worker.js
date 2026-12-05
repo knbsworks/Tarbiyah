@@ -1,4 +1,4 @@
-const CACHE_NAME = "tarbiyah-shell-v248-r26-daily-prayers-framed-mainfive";
+const CACHE_NAME = "tarbiyah-shell-v249-r5-quote-ink";
 
 const CORE = [
   "/",
@@ -10,6 +10,7 @@ const CORE = [
   "/assets/css/explore.css",
   "/assets/css/atmosphere.css",
   "/assets/css/daily-prayers.css",
+  "/assets/css/navbar.css?v=r2",
   "/assets/js/head-assets.js",
   "/assets/js/core-ui.js",
   "/assets/js/quran-workspace-runtime.js",

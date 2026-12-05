@@ -1696,7 +1696,9 @@ function _updateAdhanActive(){
   const activeIdx = nextIdx === 0 ? times.length - 1 : nextIdx - 1;
 
   // Mark active
-  const activeCalledToday = totalMins >= times[activeIdx];
+  // Between midnight and Fajr the running period is still the previous night's ʿIshāʾ,
+  // so the "now" marker must stay on it (previously it vanished after 12:00 AM).
+  const activeCalledToday = true;
   if(activeCalledToday){
     const activeEl = document.getElementById('adp-' + ORDER[activeIdx]);
     if(activeEl) activeEl.classList.add('adhan-active');
